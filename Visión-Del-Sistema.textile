@@ -2,13 +2,15 @@
 
 _Problemática_
 
-bq. En la actualidad una de las problemáticas que se puede evidenciar en la sociedad es el mal uso y control del tiempo, es decir, una persona normalmente tiene que realizar diversos eventos o trabajos durante un tiempo y la mayoría de veces no se puede organizar bien o no tiene un control de las actividades, causando estrés, errores, dificultades para pensar, entre otras. Esto puede llegar a un punto de perjudicar a la persona ya sea en un ámbito laboral o domestico perjudicándolo en el trabajo, casa y hasta llegar a un punto de enfermarse por un mal manejo del tiempo. 
+bq. En la actualidad una de las problemáticas que se puede evidenciar en la sociedad es el mal uso y control del tiempo, es decir, una persona normalmente tiene que realizar diversos eventos o trabajos durante un tiempo y la mayoría de veces no se puede organizar bien o no tiene un control de las actividades, causando estrés, errores, dificultades para pensar, entre otras. Esto puede llegar a un punto de perjudicar a la persona ya sea en un ámbito laboral o domestico afectando el desempeño en el trabajo, casa y hasta llegar a un punto de enfermarse por un mal manejo del tiempo. 
 
 _Análisis de la problemática._
 
 Problemática principal:
+bq. Mala gestión del manejo y control del tiempo de una persona.
 
 Oportunidades:
+bq. Desarrollo de un software para llevar el control del tiempo y actividades diarias de una persona, con la posibilidad de mejorar y mantener un buen manejo de su vida diaria.
 
 Necesidades de los usuarios:
 
