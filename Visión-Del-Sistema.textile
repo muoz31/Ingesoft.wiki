@@ -15,7 +15,7 @@ Oportunidades:
 Desarrollo de un software para llevar el control del tiempo y actividades diarias de una persona, con la posibilidad de mejorar y mantener un buen manejo de su vida diaria.
 
 Necesidades de los usuarios:
-
+El usuario a menudo busca ser mas eficiente en su vida cotidiana, por ejemplo organizar mas sus labores, revisar las prioridades y desechar aquellas cosas que no necesitan. Por ende, su mayor necesidad es encontrar ayudas practicas para lograr una mejor gestión, metas y objetivos definidos por estos usuarios.
 
 Llevar un control y manejo
 _Diagrama_
