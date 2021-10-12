@@ -30,7 +30,7 @@ _Visión_
 bq. "My smart time tiene como visión ser un aplicativo de ayuda y soporte para el control del tiempo de nuestros usuarios, ofreciendo una mejor experiencia y un mejor rendimiento en su vida diaria." 
 
 _Beneficios_
-
+- Siempre con el usuario, al estar en su móvil, computador o Tablet.
 
 
 
