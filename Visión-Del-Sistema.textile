@@ -19,12 +19,17 @@ Necesidades de los usuarios:
 bq. El usuario a menudo busca ser mas eficiente en su vida cotidiana, por ejemplo organizar mas sus labores, revisar las prioridades y desechar aquellas cosas que no necesitan. Por ende, su mayor necesidad es encontrar ayudas practicas para lograr una mejor gestión, metas y objetivos definidos por estos usuarios. 
 
 _Diagrama_
+
 !https://github.com/muoz31/Ingesoft/blob/main/MiDiagrama1-1.0.png!
 
 ----------------------------------------------------------------------------------------------------------------------------
 *Sistema propuesto*
 
+_Visión_
 
+bq. "My smart time tiene como visión ser un aplicativo de ayuda y soporte para el control del tiempo de nuestros usuarios, ofreciendo una mejor experiencia y un mejor rendimiento en su vida diaria." 
+
+_Beneficios_
 
 
 
