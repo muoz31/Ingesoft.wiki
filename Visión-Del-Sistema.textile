@@ -50,14 +50,11 @@ OB5-Animar a mas personas a integrarse con el App, al lograr compartir el progre
 -------------------------------------------------------------------------------------------------------------------------------
 *Características*
 
-
-
-
-
-
-
-
-
+bq.  C1-Informacion disponible en todos los dispositivos que se use y dispongan de acceso a la cuenta.
+C2-Integracion con el sistema operativo para la rápida generación de cambios o marcar tareas como finalizadas.
+C3-Sugerencias por parte del software, al usar IA, el App genera consejos analizando nuestros patrones de uso.
+C4-Alertas al usuario en caso de descuido o abandono de la rutina propuesta.
+C5-Visualizacion del historial del progreso conseguido en el tiempo de uso del App.
 
 ------------------------------------------------------------------------------------------------------------------------------------
 *Limites y restricciones*
