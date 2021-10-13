@@ -31,9 +31,10 @@ bq. "My smart time tiene como visión ser un aplicativo de ayuda y soporte para 
 
 _Beneficios_
 - Siempre con el usuario, al estar en su móvil, computador o Tablet.
-
-
-
+- Reducción de tareas escritas en papel fáciles de perder u olvidar, al no tener que escribir la rutina sino digitarla en el App.
+- Aumenta la motivación del usuario al lograr visualizar el progreso diario en el software.
+- Sincronización siempre activa, para que todos los cambios siempre estén a la orden del día.
+- Opciones siempre editables para acomodarse a la rutina.
 
 ------------------------------------------------------------------------------------------------------------------------------
 *Objetivos*
