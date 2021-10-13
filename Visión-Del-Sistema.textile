@@ -42,14 +42,8 @@ _Beneficios_
 OB1-Mejorar progresivamente la rutina de los usuarios, apoyando con ideas practicas y sencillas para lograr las metas.
 OB2-Cumplir con cada necesidad del usuario.
 OB3-Integracion con todos los dispositivos para que siempre se pueda revisar la tarea siguiente.
-OB4-
-
-
-
-
-
-
-
+OB4-Completar el 60% de las tareas para ser un día satisfactorio.
+OB5-Animar a mas personas a integrarse con el App, al lograr compartir el progreso y ver los logros objetivos. 
 
 -------------------------------------------------------------------------------------------------------------------------------
 *Características*
