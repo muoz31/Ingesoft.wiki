@@ -30,7 +30,8 @@ _Visión_
 bq. "My smart time tiene como visión ser un aplicativo de ayuda y soporte para el control del tiempo de nuestros usuarios, ofreciendo una mejor experiencia y un mejor rendimiento en su vida diaria." 
 
 _Beneficios_
-- Siempre con el usuario, al estar en su móvil, computador o Tablet.
+
+bq. - Siempre con el usuario, al estar en su móvil, computador o Tablet.
 - Reducción de tareas escritas en papel fáciles de perder u olvidar, al no tener que escribir la rutina sino digitarla en el App.
 - Aumenta la motivación del usuario al lograr visualizar el progreso diario en el software.
 - Sincronización siempre activa, para que todos los cambios siempre estén a la orden del día.
@@ -39,7 +40,7 @@ _Beneficios_
 ------------------------------------------------------------------------------------------------------------------------------
 *Objetivos*
 
-OB1-Mejorar progresivamente la rutina de los usuarios, apoyando con ideas practicas y sencillas para lograr las metas.
+bq. OB1-Mejorar progresivamente la rutina de los usuarios, apoyando con ideas practicas y sencillas para lograr las metas.
 OB2-Cumplir con cada necesidad del usuario.
 OB3-Integracion con todos los dispositivos para que siempre se pueda revisar la tarea siguiente.
 OB4-Completar el 60% de las tareas para ser un día satisfactorio.
@@ -56,11 +57,17 @@ OB5-Animar a mas personas a integrarse con el App, al lograr compartir el progre
 
 
 
+
 ------------------------------------------------------------------------------------------------------------------------------------
 *Limites y restricciones*
 
+_Limites_
 
 
+_Restricciones_
+
+# uno 
+# dos
 
 -------------------------------------------------------------------------------------------------------------------------------------
 *Interesados*
@@ -77,6 +84,8 @@ OB5-Animar a mas personas a integrarse con el App, al lograr compartir el progre
 -------------------------------------------------------------------------------------------------------------------------------------------
 *Glosario*
 
+# 
+# 
 
 
 
