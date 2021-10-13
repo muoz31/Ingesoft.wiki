@@ -64,6 +64,8 @@ OB5-Animar a mas personas a integrarse con el App, al lograr compartir el progre
 
 _Limites_
 
+# El sistema no podrá visualizar mas de un 1 usuario, si desea ver otro usuario debe cerrar sesión.
+# My smart time necesitara conexión wifi para recibir recomendaciones al usuario.
 
 _Restricciones_
 
