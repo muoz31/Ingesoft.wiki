@@ -39,6 +39,10 @@ _Beneficios_
 ------------------------------------------------------------------------------------------------------------------------------
 *Objetivos*
 
+OB1-Mejorar progresivamente la rutina de los usuarios, apoyando con ideas practicas y sencillas para lograr las metas.
+OB2-Cumplir con cada necesidad del usuario.
+OB3-Integracion con todos los dispositivos para que siempre se pueda revisar la tarea siguiente.
+OB4-
 
 
 
