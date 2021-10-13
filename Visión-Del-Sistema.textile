@@ -61,13 +61,14 @@ C5-Visualizacion del historial del progreso conseguido en el tiempo de uso del A
 
 _Limites_
 
-# El sistema no podrá visualizar mas de un 1 usuario, si desea ver otro usuario debe cerrar sesión.
-# My smart time necesitara conexión wifi para recibir recomendaciones al usuario.
+bq. 1. El sistema no podrá visualizar mas de un 1 usuario, si desea ver otro usuario debe cerrar sesión.
+2.My smart time necesitara conexión wifi para recibir recomendaciones al usuario.
 
 _Restricciones_
 
-# uno 
-# dos
+bq. 1.El sistema no se podrá vincular con otras cuentas, es una cuenta privada.
+2.
+
 
 -------------------------------------------------------------------------------------------------------------------------------------
 *Interesados*
