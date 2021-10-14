@@ -67,23 +67,22 @@ bq. 1. El sistema no podrá visualizar mas de un 1 usuario, si desea ver otro us
 _Restricciones_
 
 bq. 1.El sistema no se podrá vincular con otras cuentas, es una cuenta privada.
-2.
+2.El sistema tendra hasta un año como maximo para mirar el historial de actividades del usuario.
+3.
 
 
 -------------------------------------------------------------------------------------------------------------------------------------
 *Interesados*
 
--usuario:
+-usuario: El principal beneficiado y interesado, ya que le permitirá cumplir el objetivo y poder llevar un control de su tiempo.
 
--Cliente:
+-Cliente: Es la persona o las personas que adquieren el software donde se benefician en forma de obtención de software y de ganancias para la empresa.
 
--Vendedor del software:
+-Miembros del equipo del proyecto: Aquí abarcan todos los miembros del proyecto donde obtienen además de experiencia, la creación y valores monetarios del proyecto y el trabajo.
 
--Empresas:
+-Empresas: Son las empresas que les interesa el proyecto para ejecutarlo con sus empleados para llevar un mejor control y que cada uno se encuentre satisfecho con su trabajo, aumentándoles las ganancias.
 
-
-
-----------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------
 *Reglas del negocio*
 -Después de finalizado no se podrá modificar un evento.
 - Al finalizar el día, si las actividades son menores completadas son menores al 40% se dirá que el día no fue satisfactorio.
