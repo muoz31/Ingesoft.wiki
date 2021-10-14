@@ -78,6 +78,7 @@ bq. 1.El sistema no se podrá vincular con otras cuentas, es una cuenta privada.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 *Reglas del negocio*
+- 
 
 
 
