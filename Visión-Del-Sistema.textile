@@ -88,7 +88,8 @@ bq. 1.El sistema no se podrá vincular con otras cuentas, es una cuenta privada.
 -------------------------------------------------------------------------------------------------------------------------------------------
 *Glosario*
 
-# 
+# Evento: Un suceso de importancia que se encuentra programado, puede ser tanto social, artístico o deportivo.
+# Satisfactorio: Un sentimiento grato o de buenos resultados a un acontecimiento en especifico.
 # 
 
 
