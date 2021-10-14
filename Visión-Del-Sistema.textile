@@ -90,9 +90,17 @@ bq. 1.El sistema no se podrá vincular con otras cuentas, es una cuenta privada.
 
 # Evento: Un suceso de importancia que se encuentra programado, puede ser tanto social, artístico o deportivo.
 # Satisfactorio: Un sentimiento grato o de buenos resultados a un acontecimiento en especifico.
-# 
-
-
+# Problemática: Conjunto de problemas o inconvenientes que pueden perjudicar a una persona a corto o largo plazo.
+# Gestión: Un tramite o acción que se realiza con el fin de dirigir o administrar un proyecto para solucionar una cosa.
+# Tiempo: Periodo determinado durante el que se realiza una acción o se desarrolla un acontecimiento.
+# Manejo de tiempo: Planificar, organizar y programar los días, semanas o meses con el objetivo de de aumentar la productividad.
+# Actividad: Acción orientada a la adquisición de conocimientos nuevos o de emplear los ya adquiridos para completar las tareas.
+# Meta: El fin al que se dirigen las acciones o deseos de una persona.
+# Objetivo: Es el resultado de una serie de metas y procesos completados con el fin de alcanzar lo que se desea en la vida.
+# Progreso: Mejora o avance que experimenta una persona hacia un estado mejor o más desarrollado.
+# Rutina: Una costumbre o hábito adquirido de hacer algo de un modo determinado, la cual no requiere tomar decisiones o reflexionar lo que se va a realizar.
+# Integración: Juntar diversos elementos para que formen parte de un solo conjunto en común, por ejemplo los calendarios del software con los calendarios nativos del sistema operativo.
+# Inteligencia Artificial o IA: Es el análisis mas detallado que realiza una maquina de los eventos propuestos y asi darnos consejos practicos para mejorar.
 
 
 
