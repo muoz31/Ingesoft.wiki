@@ -78,10 +78,12 @@ bq. 1.El sistema no se podrá vincular con otras cuentas, es una cuenta privada.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 *Reglas del negocio*
-- 
-
-
-
+- Después de finalizado no se podrá modificar un evento.
+- Al finalizar el día, si las actividades son menores completadas son menores al 40% se dirá que el día no fue satisfactorio.
+- Todos los fines de semana se enviara una estadística del progreso completado en la semana.
+- Solo se pueden agregar eventos a días anteriores a hoy, no se pueden modificar los finalizados.
+- La integración con los sistemas operativos requiere de previa aprobación por el usuario.
+- El análisis de la rutina y sugerencias presentadas por el software mediante análisis de datos, solo se realizaran si el usuario acepta el tratamiento de datos personales para este fin. (Ley 1581 de 2012).
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 *Glosario*
