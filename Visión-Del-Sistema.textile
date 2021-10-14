@@ -74,7 +74,7 @@ bq. 1.El sistema no se podrá vincular con otras cuentas, es una cuenta privada.
 -------------------------------------------------------------------------------------------------------------------------------------
 *Interesados*
 
-bq. usuario: El principal beneficiado y interesado, ya que le permitirá cumplir el objetivo y poder llevar un control de su tiempo.
+bq. Usuario: El principal beneficiado y interesado, ya que le permitirá cumplir el objetivo y poder llevar un control de su tiempo.
 
 bq. Cliente: Es la persona o las personas que adquieren el software donde se benefician en forma de obtención de software y de ganancias para la empresa.
 
