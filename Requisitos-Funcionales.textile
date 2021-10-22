@@ -26,4 +26,3 @@ bq. - El campo fecha de evento solo aceptara fechas después del día de hoy y e
 
 
 
-holaaaaaaaaaaa
