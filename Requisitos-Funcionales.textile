@@ -1,21 +1,25 @@
-Requisitos Funcionales 
+**Requisitos Funcionales**
 
-Agendamiento:
-- El sistema notificara por medio de un pop-up cuando se registre un nuevo evento.
+__Agendamiento:__
+
+bq. - El sistema notificara por medio de un pop-up cuando se registre un nuevo evento.
 - El sistema agendara automáticamente todos los eventos en el calendario del sistema y del aplicativo para mayor control.
 
-Eventos:
-- A cada evento se le asignara un identificador único, el cual será usado para identificar cualquier modificación subsecuentes que se le realicen sobre este.
+__Eventos:__
+
+bq. - A cada evento se le asignara un identificador único, el cual será usado para identificar cualquier modificación subsecuentes que se le realicen sobre este.
 - Al ingresar comentarios a los eventos o modificaciones, estos serán siempre asociados al mismo identificador del evento principal.
 - El sistema permitirá el aplazamiento de eventos, siempre y cuando no se haya dado por finalizado.
 - El sistema permitirá la eliminación de eventos que aun no se hayan dado por eliminados.
 
-Generales:
-- El sistema permitirá visualizar el historial de los eventos realizados.
+__Generales:__
+
+bq. - El sistema permitirá visualizar el historial de los eventos realizados.
 - El sistema debe de poder emitir: La hora del evento, el comentario del evento, el nombre del evento, la duración del evento y las opciones para finalizar o aplazar.
 - El sistema permitirá solamente el acceso a usuarios registrados.
 
-Interfaz:
-- El campo fecha de evento solo aceptara fechas después del día de hoy y el día actual.
+__Interfaz:__
+
+bq. - El campo fecha de evento solo aceptara fechas después del día de hoy y el día actual.
 - El campo nombre solo acepta caracteres alfabéticos.
 - El campo email solo aceptara direcciones de correo validas.
