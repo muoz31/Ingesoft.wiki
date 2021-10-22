@@ -24,5 +24,6 @@ bq. - El campo fecha de evento solo aceptara fechas después del día de hoy y e
 - El campo nombre solo acepta caracteres alfabéticos.
 - El campo email solo aceptara direcciones de correo validas.
 
-
-
+-------------------------------------------------------------------------------------------------------------
+!https://github.com/muoz31/Ingesoft/blob/dcc90076429e4f87465ceec433c7d4af32e3053f/requisitos%20funcionales%20imagen.png!
+-------------------------------------------------------------------------------------------------------------
