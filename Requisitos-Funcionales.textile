@@ -23,3 +23,7 @@ __Interfaz:__
 bq. - El campo fecha de evento solo aceptara fechas después del día de hoy y el día actual.
 - El campo nombre solo acepta caracteres alfabéticos.
 - El campo email solo aceptara direcciones de correo validas.
+
+
+
+holaaaaaaaaaaa
