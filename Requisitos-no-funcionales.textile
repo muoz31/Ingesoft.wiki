@@ -1,7 +1,8 @@
 *REQUISITOS  NO FUNCIONALES*
 
-Generales 
-- La aplicación debe ser fácil de usar.
+__Generales:__
+
+bq. - La aplicación debe ser fácil de usar.
 - Toda notificación de nuevo evento debe ser enviada al usuario en menos de 5 segundos de su registro.
 - El tiempo de inicio del aplicativo se debe realizar en el menor tiempo posible.
 - Los datos modificados en un dispositivo se deben actualizar en otro para que el usuario pueda ver la información de manera correcta en cualquiera de sus dispositivos.
@@ -10,16 +11,19 @@ Generales
 - El sistema debe tener una disponibilidad del 99,99% de las veces en que un usuario intente accederlo.
 - El sistema no revelara a sus operadores los datos personales de sus clientes.
 
-Interfaz
-- La interfaz del aplicativo debe ser sencilla e intuitiva para todo tipo de usuario.
+__Interfaz:__
+
+bq. - La interfaz del aplicativo debe ser sencilla e intuitiva para todo tipo de usuario.
 - El sistema debe poseer interfaces gráficas bien formadas.
 - La publicidad del aplicativo no superara el 10% de la interfaz.
 
-Eventos 
-- El aplicativo debe poder funcionar de manera offline y sincronizar luego su cuenta cuando disponga del acceso a internet.
+__Eventos:__
+
+bq. - El aplicativo debe poder funcionar de manera offline y sincronizar luego su cuenta cuando disponga del acceso a internet.
 - Los colores de los eventos de la aplicación van acorde al estado de los eventos (Finalizado, en curso y programado).
 - El sistema permitirá visualizar la imagen puesta por el usuario junto con su descripción de algún evento en particular.
 
-Compatibilidad
-- El aplicativo debe ser compatible con todas las versiones de Android superior a 4.4(Kitkat), versiones superiores a IOS 9.0 y Windows 7.
+__Compatibilidad:__
+
+bq. - El aplicativo debe ser compatible con todas las versiones de Android superior a 4.4(Kitkat), versiones superiores a IOS 9.0 y Windows 7.
 - El aplicativo debe ser ligero y consumir la menor cantidad de recursos posibles para una mejor experiencia de usuario.
