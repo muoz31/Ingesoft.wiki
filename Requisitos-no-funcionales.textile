@@ -27,3 +27,9 @@ __Compatibilidad:__
 
 bq. - El aplicativo debe ser compatible con todas las versiones de Android superior a 4.4(Kitkat), versiones superiores a IOS 9.0 y Windows 7.
 - El aplicativo debe ser ligero y consumir la menor cantidad de recursos posibles para una mejor experiencia de usuario.
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+!https://github.com/muoz31/Ingesoft/blob/e1a08b8bd0510e487676b31d156fc1f2923db4df/requisito%20no%20funcional.png!
+
+----------------------------------------------------------------------------------------------------------------------------------------
