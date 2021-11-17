@@ -18,3 +18,23 @@ __Caso de uso CDU-004__
 __Caso de uso CDU-005__
 
 ![](https://github.com/muoz31/Ingesoft/blob/main/Caso%20de%20uso%20CDU-005.png)
+
+__Caso de uso CDU-006__
+
+![](https://github.com/muoz31/Ingesoft/blob/main/CDU-006.png)
+
+__Caso de uso CDU-007__
+
+![](https://github.com/muoz31/Ingesoft/blob/main/CDU-007.png)
+
+__Caso de uso CDU-008__
+
+![](https://github.com/muoz31/Ingesoft/blob/main/CDU-008.png)
+
+__Caso de uso CDU-009__
+
+![](https://github.com/muoz31/Ingesoft/blob/main/CDU-009.png)
+
+__Caso de uso CDU-010__
+
+![](https://github.com/muoz31/Ingesoft/blob/main/CDU-010.png)
