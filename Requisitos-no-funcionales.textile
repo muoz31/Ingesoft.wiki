@@ -33,3 +33,21 @@ bq. - El aplicativo debe ser compatible con todas las versiones de Android super
 !https://github.com/muoz31/Ingesoft/blob/e1a08b8bd0510e487676b31d156fc1f2923db4df/requisito%20no%20funcional.png!
 
 ----------------------------------------------------------------------------------------------------------------------------------------
+
+__Generales__
+
+!https://github.com/muoz31/Ingesoft/blob/main/Funcionales%201.png!
+
+!https://github.com/muoz31/Ingesoft/blob/main/Funcionales%201.1.png!
+
+__Interfaz__
+
+!https://github.com/muoz31/Ingesoft/blob/main/Funcionales%202.png!
+
+__Eventos__
+
+!https://github.com/muoz31/Ingesoft/blob/main/Funcionales%203.png!
+
+__Compatibilidad__
+
+!https://github.com/muoz31/Ingesoft/blob/main/Funcionales%204.png!
