@@ -39,15 +39,12 @@ __Generales__
 !https://github.com/muoz31/Ingesoft/blob/main/Funcionales%201.png!
 
 !https://github.com/muoz31/Ingesoft/blob/main/Funcionales%201.1.png!
-
 __Interfaz__
 
 !https://github.com/muoz31/Ingesoft/blob/main/Funcionales%202.png!
-
 __Eventos__
 
 !https://github.com/muoz31/Ingesoft/blob/main/Funcionales%203.png!
-
 __Compatibilidad__
 
 !https://github.com/muoz31/Ingesoft/blob/main/Funcionales%204.png!
