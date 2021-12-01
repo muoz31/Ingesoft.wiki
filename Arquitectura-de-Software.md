@@ -8,7 +8,7 @@
 
 ### Vista de desarrollo
 
-
+![](https://github.com/muoz31/Ingesoft/blob/4a6700be0e8acf4e352c297c69304dbdb79b633f/vista%20del%20desarrollador%202.drawio)
 
 ### Vista de proceso
 
