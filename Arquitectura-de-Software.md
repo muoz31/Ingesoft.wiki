@@ -2,7 +2,9 @@
 
 2) Diseños de vistas 4+1 entorno a la arquitectura antes mencionada:
 
-### vista lógica
+### Vista lógica
+
+![](https://github.com/muoz31/Ingesoft/blob/main/Vista%20logica.drawio.png)
 
 
 
