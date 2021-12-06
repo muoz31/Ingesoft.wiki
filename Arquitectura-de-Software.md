@@ -14,7 +14,7 @@
 
 ### Vista de proceso
 
-
+![](https://github.com/muoz31/Ingesoft/blob/7f49e3a418f8b819f45dd38325d813bb3bb7aebc/MiDiagrama1-1.0.png)
 ### Vista física
 
 ![](https://github.com/muoz31/Ingesoft/blob/b399a09023840a6c566b77ad1e11c394e8487d78/vista%20fisica.drawio.png)
