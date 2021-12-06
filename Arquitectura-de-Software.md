@@ -18,6 +18,9 @@
 ### Vista física
 
 ![](https://github.com/muoz31/Ingesoft/blob/b399a09023840a6c566b77ad1e11c394e8487d78/vista%20fisica.drawio.png)
-### casos de uso
+
+### Casos de uso
+
+![](https://github.com/muoz31/Ingesoft/blob/main/Vista%20de%20escenarios.drawio.png)
 
 
