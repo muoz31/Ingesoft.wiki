@@ -10,3 +10,7 @@
 
 
 ### **Diagrama de clases**
+
+
+![](https://github.com/muoz31/Ingesoft/blob/00db163f5bdec1c893fb2c9927e2152856a8bef1/modelo%20de%20datos.drawio.png)
+
