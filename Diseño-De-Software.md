@@ -6,6 +6,7 @@
 
 ### **Diagramas de secuencia**
 
+![](https://github.com/muoz31/Ingesoft/blob/main/Diagrama%20de%20secuencia%201.drawio.png)
 
 
 
