@@ -1,5 +1,7 @@
 ### ****Modelo de datos****
 
+![](https://github.com/muoz31/Ingesoft/blob/5a4b3397a9afa7f3392ea996aa35be99a6ef1602/modelo%20de%20datos%201.drawio.png)
+
 ![](https://github.com/muoz31/Ingesoft/blob/c0c4539575227db4b186fd02249fbf31f2bd127e/diagrama%203.png)
 
 
