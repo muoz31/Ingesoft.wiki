@@ -10,7 +10,9 @@
 
 ![](https://github.com/muoz31/Ingesoft/blob/main/Diagrama%20de%20secuencia%201.drawio.png)
 
+![](https://github.com/muoz31/Ingesoft/blob/main/diagrama%20de%20secuencia%202.drawio.png)
 
+![](https://github.com/muoz31/Ingesoft/blob/main/Diagrama%20de%20secuencia%203.drawio.png)
 
 ### **Diagrama de clases**
 
