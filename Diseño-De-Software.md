@@ -14,6 +14,8 @@
 
 ![](https://github.com/muoz31/Ingesoft/blob/main/Diagrama%20de%20secuencia%203.drawio.png)
 
+![](https://github.com/muoz31/Ingesoft/blob/main/Diagrama%20de%20secuencia%204.drawio.png)
+
 ### **Diagrama de clases**
 
 
