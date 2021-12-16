@@ -5,7 +5,7 @@
 ### Vista lógica:
 
 ![](https://github.com/muoz31/Ingesoft/blob/main/Vista%20logica.drawio.png)
-
+![](https://github.com/muoz31/Ingesoft/blob/main/Vista%20logica%201.1.drawio.png)
 
 
 ### Vista de desarrollo:
